@@ -1,0 +1,230 @@
+body {
+  background-color: #F9FAFB;
+  font-family: Helvetica, sans-serif;
+}
+
+.inner-container {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Typography */
+h1, h2, h3 {
+  text-align: center;
+  color: #374151;
+}
+
+h1 {
+  font-size: 1.5rem; /* 24px */
+}
+
+h2 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  text-transform: uppercase;
+}
+
+h3 {
+  font-size: 1.4375rem; /* 23px */
+}
+
+p.lead {
+  font-size: 1.125rem;
+  text-transform: uppercase;
+  text-align: center;
+}
+
+/* Header */
+header {
+  background-color: #4B5563;
+  padding: 1.25rem;
+}
+
+header .flex-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header a {
+  text-decoration: none;
+  color: #fff;
+}
+
+header ul {
+  gap: 1.25rem;
+  display: flex; /* added display flex for gap to work */
+}
+
+nav li {
+  text-align: center;
+  border: 1px solid white;
+  border-radius: 8px;
+  color: white;
+  padding: 0.5rem; /* 8px */
+  width: 7rem;
+  cursor: pointer;
+  list-style: none;
+}
+
+/* Hover state for nav li */
+nav ul li:hover {
+  background-color: #6B7280; /* a gray shade as choice */
+}
+
+/* Hero */
+.hero .text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .btn {
+  text-align: center;
+  border: 1px solid #4B5563;
+  border-radius: 8px;
+  color: #4B5563;
+  padding: 0.5rem;
+  width: 12rem;
+  margin: 3rem 0;
+  display: inline-block;
+  cursor: pointer;
+  background-color: transparent;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.hero .btn:hover {
+  background-color: #4B5563; /* dark background */
+  color: #F9FAFB; /* light text */
+}
+
+.hero img {
+  width: 100%;
+  margin-bottom: 3rem;
+}
+
+/* Intro */
+.intro {
+  background-color: #4B5563;
+  margin-bottom: 3rem;
+  padding: 2rem 0; /* added vertical padding for better spacing */
+}
+
+.intro h3 {
+  color: white;
+  margin-bottom: 1rem;
+  text-align: left;
+}
+
+.intro .text {
+  padding-left: 1rem;
+  color: white;
+}
+
+/* Events */
+.events {
+  margin-bottom: 3rem;
+  display: flex; /* to align cards side by side */
+  gap: 1rem; /* space between cards */
+  justify-content: center; /* center cards if space available */
+}
+
+.events .card {
+  border: 1px solid #4B5563;
+  border-radius: 8px;
+  color: #6B7280;
+  padding: 2rem;
+  margin-left: 1rem;
+  height: 35rem;
+  text-align: center;
+  box-shadow: 2px 10px 40px rgba(83, 37, 144, 0.4);
+  flex: 1 1 40%; /* flexible width but try to keep 40% */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.events .card img {
+  margin-top: 1rem;
+  border-radius: 0.25rem;
+  width: 75%;
+  display: inline-block;
+}
+
+.events .card p,
+.events .card ul {
+  text-align: left;
+  margin-top: 3rem;
+  list-style-type: circle;
+}
+
+/* Services */
+.services {
+  background: #9CA3AF;
+  padding: 3rem 0;
+}
+
+.services .flex-container {
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.services .card {
+  border: 1px solid #9EA3AB;
+  border-radius: 8px;
+  color: #6B7280;
+  padding: 2rem;
+  background: #F1F2F5;
+  width: 14rem;
+  height: 12rem;
+  text-align: center;
+  box-shadow: 2px 10px 40px rgba(83, 37, 144, 0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.services .card p {
+  text-align: center;
+  margin: 0;
+  padding-top: 1rem;
+}
+
+/* Footer */
+footer {
+  background-color: #4B5563;
+  color: white;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+footer h2 {
+  color: white;
+}
+
+footer .btn {
+  text-align: center;
+  border-radius: 8px;
+  color: #464647;
+  padding: 0.5rem;
+  width: 12rem;
+  display: inline-block;
+  text-decoration: none;
+  margin-top: 1rem;
+  background-color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease, text-decoration 0.3s ease;
+}
+
+footer .btn:hover {
+  background-color: #D1D5DB; /* lighter gray for hover */
+  text-decoration: underline;
+}
